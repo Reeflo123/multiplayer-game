@@ -1,0 +1,56 @@
+{
+ "theme": "steel",
+ "topic": "raise your standards",
+ "hook": [
+  "YOU GET WHAT",
+  "you accept"
+ ],
+ "lines": [
+  "#You don't get what you *want.*",
+  "You get what you *accept.*",
+  "Every day, you're quietly setting a *bar.*",
+  "And your life rises exactly to that *line.*",
+  "#Look at what you put up with.",
+  "Sleeping in after every alarm. *Again.*",
+  "Saying you'll start Monday. Every *Monday.*",
+  "Leaving the work half done and calling it *fine.*",
+  "#That's not bad luck. That's your *standard.*",
+  "And standards are *contagious.*",
+  "Accept a little less once, and it gets *easier.*",
+  "Accept it twice, and it becomes *normal.*",
+  "#But it works the other way too.",
+  "Make the bed even when nobody will *see.*",
+  "Finish the set even when you could *stop.*",
+  "Hand in the work you'd sign your *name* on.",
+  "Keep the promise you made to yourself at *6am.*",
+  "#Small things. But they *stack.*",
+  "Soon a high bar doesn't feel like *effort.*",
+  "It just feels like who you *are.*",
+  "#So today, raise it by one *notch.*",
+  "Just one. Then hold the *line.*",
+  "Because the life you want is waiting above your current *limit.*"
+ ],
+ "end": [
+  "RAISE THE",
+  "BAR.",
+  "Follow for your daily push at 7am & 7pm."
+ ],
+ "cover": {
+  "lines": [
+   "RAISE",
+   "YOUR",
+   "STANDARDS."
+  ],
+  "accent_lines": [
+   2
+  ],
+  "sub": "You get what you accept.",
+  "bg_time": 20
+ },
+ "post": {
+  "title": "You Don't Get What You Want. You Get What You Accept.",
+  "caption": "Your life rises to the bar you set. Raise it by one notch today. 📈",
+  "hashtags": "#standards #discipline #selfimprovement #mindset #motivation",
+  "first_comment": "What's one standard you're raising starting today? 👇"
+ }
+}
